@@ -90,6 +90,11 @@ A short intro cinematic shot: a character on a ship at sunset.
 
 A test browser strategy game, built while waiting for Grok 4.8. Shown here: the commander sheet and troops pages.
 
+## Tools built with Grok
+
+- **Clip editing pipeline** — Python + ffmpeg, cuts synced to the music's beat grid, with a per-section render cache. The clip on X was made with it.
+- **OGame visual extension** — browser extension that only changes what the game looks like, with no automation. Source is private.
+
 ## Projects
 
 - **Rome Adventure** — 3D action game in Godot 4.7. Source is private.
