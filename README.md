@@ -88,12 +88,12 @@ A short intro cinematic shot: a character on a ship at sunset.
 
 ![Rome_Artifacts commander and troops pages](media/14_rome_artifacts.jpg)
 
-Browser strategy UI in React: commander sheet and troops.
+A test browser strategy game, built while waiting for Grok 4.8. Shown here: the commander sheet and troops pages.
 
 ## Projects
 
 - **Rome Adventure** — 3D action game in Godot 4.7. Source is private.
-- **Rome_Artifacts** — browser strategy game in React, Node and PostgreSQL. Source is private.
+- **Rome_Artifacts** — test browser strategy game in React, Node and PostgreSQL, a sandbox while waiting for Grok 4.8. Source is private.
 - **GhostStair** — 2D chibi sprites in a 3D world. Source is private.
 - **2DAntyStory** — short manga tests. Source is private.
 
