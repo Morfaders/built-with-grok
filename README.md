@@ -4,6 +4,8 @@ Seven months of images, worlds and games, made with Grok Bot and Grok Build.
 
 [Watch the progress clip](https://x.com/morfaders/status/2129528319720985007)
 
+> Honest note: Grok for Builders caught me off guard. In the last 24 hours I found out Grok could dig up everything I'd made with it over seven months and cut it into a video. The clip and this page were both put together that fast.
+
 ## Timeline
 
 ### May 2026 — Image and video generation
